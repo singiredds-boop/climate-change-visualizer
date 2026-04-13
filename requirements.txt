@@ -1,0 +1,8 @@
+matplotlib
+seaborn
+scipy
+pandas
+jupyter
+matplotlib
+numpy
+pandas
